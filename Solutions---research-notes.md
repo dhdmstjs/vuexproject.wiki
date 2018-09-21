@@ -3,7 +3,7 @@
 <img width="573" alt="screen shot 2018-09-20 at 9 49 29 pm" src="https://user-images.githubusercontent.com/24529218/45854012-222fe480-bd1f-11e8-8823-61b5df7dd1fd.png">
 
 example:
->  <link rel=stylesheet href=https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css?v=1.0> 
+` <link rel=stylesheet href=https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css?v=1.0> `
 
 
 2. Bootstrap과 Webpack을 이용한 번들링 최적화
