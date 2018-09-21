@@ -12,6 +12,8 @@ example:
 
 <img width="460" alt="screen shot 2018-09-20 at 9 51 36 pm" src="https://user-images.githubusercontent.com/24529218/45854063-628f6280-bd1f-11e8-82fb-e8617ff9a56c.png">
 
+to check webpack works in terminal run webpack 
+
 
 3. Vuex 스터디 및 샘플 코드 구현
 - Vuex에 state를 저장할 경우 발생할 수 있는 문제점에 대해서 예상하고 이를 극복할 수 있는 코드 구현하기
